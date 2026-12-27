@@ -1,0 +1,18 @@
+# Monitored phase estimation
+
+How many classical labels must an environment detector supply for global inverse-square phase error? Compare one parallel exposure with fixed independent dephasing, all trials counted. The two optimized models are fixed binary error parities and general collective measurements of the purifying environment. Arbitrary nonlinear compression of measured errors remains open.
+
+- [Story and thresholds](README.md)
+- [Proof map](science/README.md)
+- [Model, risk for every budget, and all-detector bounds](science/model.md)
+- [Why parity checks lose a logarithm and where linearity matters](science/parity.md)
+- [Achieving the parity law with a pilot and a sine register](science/blocks.md)
+- [Joint measurement and all report costs](science/coherent.md)
+- [Why a Gaussian coordinate is accurate enough](science/spin.md)
+- [How the receiver handles unobserved coordinates](science/translation.md)
+- [Literature and model differences](references/RELATED_WORK.md)
+- [Bibliography](references/references.bib)
+- [Study guide](learning/README.md)
+- [Four-probe example](learning/BRIDGE.md)
+- [Thirty milestones](learning/MILESTONES.md)
+- [Run the finite checks](verification/README.md)
